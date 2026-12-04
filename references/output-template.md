@@ -5,7 +5,7 @@
 `organized/YYYY-MM-DD-<slug>.md`  
 If the source was `.docx`, you may save `.docx` instead; keep the same stem.
 
-`<slug>`: 3–6 lowercase words from the draft title or first claim, hyphenated.
+`<slug>`: 3–6 words from the draft title or first claim, hyphenated. A Chinese draft may use a short Chinese or pinyin slug.
 
 ## Required sections
 
@@ -29,7 +29,8 @@ If the source was `.docx`, you may save `.docx` instead; keep the same stem.
 ## Rules
 
 - Do not invent section titles the user did not confirm.
-- Keep original wording whenever possible.
+- Keep original wording. Do not polish, paraphrase, or add connective sentences to make the draft "smoother."
+- Do not silently reconcile contradictions; leave them as named `TBD` or keep both lines.
 - Every Organized bullet needs a source if it came from search.
 
 ## Second pass
